@@ -1,4 +1,4 @@
-# Its formats are later versions of Ghostbusters' and the folders are the same (see [[Ghostbusters]]). Nothing exported has been tested in-game yet as of writing this wiki so reports are welcome.
+# Its formats are later versions of Ghostbusters' and the folders are the same (see [[Ghostbusters: The Video Game (Remastered)]]). Nothing exported has been tested in-game yet as of writing this wiki so reports are welcome.
 
 ## Notes
 - **Walkers** have no color in their diffuse map: It picks colors from a gradient image, one row for skin and one for clothes. See [[Materials and Textures]].
