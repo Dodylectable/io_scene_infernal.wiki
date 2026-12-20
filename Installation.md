@@ -1,5 +1,5 @@
 ## Requirements
-- **Blender 4.x or 5.0** (developed on 4.5 LTS, also tested on 5.0.1).
+- **Blender 4.X or 5.X** (Developed on 4.5 LTS and also tested on 5.0.1).
 - The game's files **extracted** from their `.POD` archives. [Infernal_PODTool.py](https://github.com/Dodylectable/Research/blob/main/Python/Infernal_PODTool.py) extracts and packs them.
 
 ## Installing
