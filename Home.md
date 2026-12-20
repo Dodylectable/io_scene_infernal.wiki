@@ -27,8 +27,8 @@ This wiki for the plugin houses information on what to expect with limitations a
 - [[Game Limitations]]: Read this first, it's what will crash or break your mod.
 - [[Custom Model Export Guide]]: The general steps for every game.
 - [[Skeletons and Animations]]: Importing, editing and exporting them, and adding bones.
-- [[Materials and Textures]]: The game data of a material, editing an `.MTB`, texture settings.
-- [[BloodRayne 1 and 2]], [[Aeon Flux]], [[Ghostbusters]], [[The Walking Dead Survival Instinct]], [[Silent Hill Book of Memories]]
+- [[Materials and Textures]]: The game data of a material, Editing an `.MTB`, texture settings.
+- [[BloodRayne 1 & 2]], [[Aeon Flux]], [[Ghostbusters: The Video Game (Remastered)]], [[The Walking Dead: Survival Instinct]], [[Silent Hill: Book of Memories]]
 - [[Troubleshooting]]
 
 ## Credits
